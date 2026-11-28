@@ -1,0 +1,19 @@
+{
+  "repository": "Neguchads/cdos-nintendods-recomp",
+  "revision": "33a699174d9aa401fcb66dafb0cd7aea5ad19d2b",
+  "path": "quality/features.json",
+  "git_blob_sha": "a09312613f36162003e0792712fa8637d3d4647b",
+  "groups": 21,
+  "requirements": 123,
+  "status_counts": {
+    "documented_verified": 57,
+    "implemented": 13,
+    "beta": 2,
+    "partial": 3,
+    "planned": 33,
+    "unverified": 15,
+    "in_progress": 0,
+    "blocked": 0,
+    "regression": 0
+  }
+}

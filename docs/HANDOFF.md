@@ -44,3 +44,7 @@ Added six profile definitions, inactive dependency/reusable CI examples, release
 ## Governance phase 3
 
 Phase 2 commit `930ba9d2fc66b1967037b2444e94a77c5975c704` had eight successful observed checks. See [GOVERNANCE_AUDIT.md](GOVERNANCE_AUDIT.md) for evidence and independent CDOS inventory comparison. Added a read-only adoption preview and tests; the new revision requires its own CI outcome. No consumer change or merge. Next: inspect the latest PR #7 checks and review real GitHub rendering, workflow semantics and CDOS development divergence before adoption.
+
+## Governance phase 4
+
+Commit b4879526ce83ffe5ba12fcf502d04c20d19c3109 had eight successful observed checks. Added dedicated compatibility CI using the pinned public CDOS registry only, Git blob identity and expected counts, reusable metadata workflow, inventory regression tests and a case-insensitive PR template preview correction. New revision CI remains unverified at commit time. See GOVERNANCE_ADOPTION.md for divergent CDOS branches and rollback constraints. No consumer refs, settings, release or active game workflows changed.

@@ -20,3 +20,7 @@ Date: 2026-11-28. Scope: structural audit and draft master pack; not a certifica
 Run python tools/preview_governance_adoption.py /path/to/consumer to produce a read-only JSON inventory of selected forms and PR template. It never writes to the consumer, applies rulesets or enables workflows. Existing files remain manual-review items, even where content could be migrated. Check other possible template locations and local controls before adoption. Review all nonselected artifacts separately.
 
 Next: independently review draft PR #7, validate real registry with Python, inspect consumer branch divergence, and prepare a separate opt-in CDOS adoption PR only after master pack approval.
+
+## Phase 3 verification and phase 4 scope
+
+All eight observed checks at b4879526ce83ffe5ba12fcf502d04c20d19c3109 passed (CSR matrix push/PR, NAVI verify, NEF audit). See runs 46190223121, 46190217859 and 46190223539. A new dedicated compatibility workflow now tests the actual pinned public CDOS registry; its results must be independently checked on the new revision. CDOS development divergence was confirmed; see GOVERNANCE_ADOPTION.md.

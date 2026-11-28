@@ -32,3 +32,7 @@ See profiles.json, profiles/, RELEASE_CHECKLIST.md, CODEOWNERS.md and workflows/
 ## Read-only adoption preview
 
 Run python tools/preview_governance_adoption.py /path/to/consumer from the CHAD repository. Existing customizations are reported, never overwritten. The preview covers selected forms and one conventional PR template path; it cannot certify all alternate locations or administrative settings. See ../../docs/GOVERNANCE_AUDIT.md.
+
+## Reviewed caller and adoption plan
+
+The central repository now provides a reusable metadata-only workflow at .github/workflows/governance-contract.yml and a dedicated compatibility workflow. Reference the reusable workflow by reviewed immutable SHA, and retain the native verification jobs. See ../../docs/GOVERNANCE_ADOPTION.md. The draft templates remain inactive until reviewed adoption.

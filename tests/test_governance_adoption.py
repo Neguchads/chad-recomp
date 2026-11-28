@@ -43,5 +43,13 @@ class AdoptionPreviewTests(unittest.TestCase):
             target.write_text("existing", encoding="utf-8")
             self.assertEqual(preview(root)["files"][-1]["status"], "manual_review_alternate_pr_template")
 
+    def test_uppercase_pr_template_identical(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            target = root / ".github/PULL_REQUEST_TEMPLATE.md"
+            target.parent.mkdir(parents=True)
+            target.write_bytes((PACK / "PULL_REQUEST_TEMPLATE.md").read_bytes())
+            self.assertEqual(preview(root)["files"][-1]["status"], "identical")
+
 if __name__ == "__main__":
     unittest.main()

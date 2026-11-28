@@ -1,0 +1,25 @@
+name: CHAD governance contract
+on:
+  workflow_call:
+    inputs:
+      profile:
+        description: Declared project profile; native checks remain separate
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check profile declaration
+        shell: bash
+        env:
+          PROFILE: ${{ inputs.profile }}
+        run: |
+          case "$PROFILE" in
+            cpp-cmake|python|node-typescript|rust|dotnet|documentation) ;;
+            *) echo "Unsupported profile"; exit 1 ;;
+          esac
+          echo "Metadata only; no native build or release certification."

@@ -23,3 +23,6 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 
 - [x] Add read-only adoption preview and document initial consumer audit (implementation; latest tests pending at commit time).
 - [ ] Review actual GitHub form rendering, workflow semantics, real-registry Python validation and consumer rollout.
+
+- [x] Add pinned consumer inventory compatibility workflow and reusable metadata contract; review CI at the new commit before marking validation complete.
+- [ ] Review CDOS divergent development history, approve master version, and prepare non-destructive pilot adoption.

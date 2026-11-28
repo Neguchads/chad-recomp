@@ -1,0 +1,43 @@
+name: CHAD governance compatibility
+on:
+  push:
+    branches: [main, development]
+  pull_request:
+    branches: [main, development]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: governance-compatibility-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  metadata-contract:
+    uses: ./.github/workflows/governance-contract.yml
+    with:
+      profile: documentation
+  compatibility:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - name: Validate master pack and regression tests
+        run: |
+          python tools/validate_governance.py
+          python -m unittest discover -s tests -v
+      - name: Download pinned public CDOS registry only
+        shell: bash
+        run: |
+          curl --fail --silent --show-error --location --proto '=https' --max-time 30 --max-filesize 2000000 \
+            https://raw.githubusercontent.com/Neguchads/cdos-nintendods-recomp/33a699174d9aa401fcb66dafb0cd7aea5ad19d2b/quality/features.json \
+            --output "$RUNNER_TEMP/cdos-features.json"
+      - name: Validate exact registry and expected inventory counts
+        shell: bash
+        run: |
+          python tools/check_consumer_inventory.py "$RUNNER_TEMP/cdos-features.json" examples/cdos-inventory-baseline.json
+          python tools/feature_assurance.py "$RUNNER_TEMP/cdos-features.json" --output "$RUNNER_TEMP/cdos-summary.json"
+          python tools/feature_assurance.py "$RUNNER_TEMP/cdos-features.json" --output "$RUNNER_TEMP/cdos-summary.json" --check

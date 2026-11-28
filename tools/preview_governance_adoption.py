@@ -44,7 +44,12 @@ def preview(root, pack=PACK):
                             root / ".github/pull_request_template.md",
                             root / ".github/PULL_REQUEST_TEMPLATE",
                             root / ".github/pull_request_template"]
-                if any(p.exists() or p.is_symlink() for p in variants):
+                # Compare actual directory entry spelling, including on case-insensitive filesystems.
+                def exact_entry(path):
+                    if not path.parent.is_dir() or path.parent.is_symlink():
+                        return False
+                    return any(child.name == path.name for child in path.parent.iterdir())
+                if any(exact_entry(p) for p in variants):
                     result.append({"template": src, "target": dest, "status": "manual_review_alternate_pr_template", "master_sha256": digest(source), "existing_sha256": None})
                     continue
             if target.exists():
