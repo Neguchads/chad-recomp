@@ -1,0 +1,15 @@
+{
+  "blank_issues_enabled": true,
+  "contact_links": [
+    {
+      "name": "Security and private reporting",
+      "url": "https://github.com/Neguchads/chad-recomp/security/policy",
+      "about": "Follow SECURITY.md for sensitive reports; do not post exploit details or secrets publicly."
+    },
+    {
+      "name": "Engineering standard and scope",
+      "url": "https://github.com/Neguchads/chad-recomp/blob/main/docs/STANDARD.md",
+      "about": "Review the CSR requirements before opening an issue."
+    }
+  ]
+}

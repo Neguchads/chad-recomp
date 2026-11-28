@@ -48,3 +48,7 @@ Phase 2 commit `930ba9d2fc66b1967037b2444e94a77c5975c704` had eight successful o
 ## Governance phase 4
 
 Commit b4879526ce83ffe5ba12fcf502d04c20d19c3109 had eight successful observed checks. Added dedicated compatibility CI using the pinned public CDOS registry only, Git blob identity and expected counts, reusable metadata workflow, inventory regression tests and a case-insensitive PR template preview correction. New revision CI remains unverified at commit time. See GOVERNANCE_ADOPTION.md for divergent CDOS branches and rollback constraints. No consumer refs, settings, release or active game workflows changed.
+
+## Governance phase 5
+
+Phase 4 commit 3384ce9beacd8bdf3952007f338b99185d84afd4 passed all 12 observed checks including real pinned CDOS inventory validation. Staged CHAD self-adoption in .github on development, retaining the toolchain template; added Actions-only Dependabot, pinned the existing CSR matrix actions without changing the matrix/test commands, and added master/installed consistency tests. No new default-branch adoption or release is claimed; GitHub form rendering and new-revision CI remain pending. CDOS legacy development contains tracked .dospatch additions inconsistent with the current main manual-import policy; do not merge or redistribute pending creator provenance review. See GOVERNANCE_ADOPTION.md. No consumer files or branches changed.

@@ -26,3 +26,7 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 
 - [x] Add pinned consumer inventory compatibility workflow and reusable metadata contract; review CI at the new commit before marking validation complete.
 - [ ] Review CDOS divergent development history, approve master version, and prepare non-destructive pilot adoption.
+
+- [x] Dedicated compatibility CI passed on commit 3384ce9beacd8bdf3952007f338b99185d84afd4 (12 observed successful checks).
+- [x] Stage self-adoption of forms, PR template and Actions-only Dependabot on CHAD development; latest revision checks and default-branch rendering pending.
+- [ ] Resolve CDOS licensing/provenance and reconcile divergent development history without introducing legacy bundled patches into main. Pilot adoption remains blocked.

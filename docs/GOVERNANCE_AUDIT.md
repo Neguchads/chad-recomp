@@ -24,3 +24,7 @@ Next: independently review draft PR #7, validate real registry with Python, insp
 ## Phase 3 verification and phase 4 scope
 
 All eight observed checks at b4879526ce83ffe5ba12fcf502d04c20d19c3109 passed (CSR matrix push/PR, NAVI verify, NEF audit). See runs 46190223121, 46190217859 and 46190223539. A new dedicated compatibility workflow now tests the actual pinned public CDOS registry; its results must be independently checked on the new revision. CDOS development divergence was confirmed; see GOVERNANCE_ADOPTION.md.
+
+## Phase 4 verification
+
+Commit 3384ce9beacd8bdf3952007f338b99185d84afd4: all 12 observed checks completed successfully, including both compatibility jobs, reusable metadata contract calls, CSR OS matrix and NAVI/NEF. Compatibility runs 46191533911 and 46191530074 validate the real pinned public CDOS inventory with Python, blob identity, expected counts and deterministic output check. This is not gameplay validation. Phase 5 stages CHAD self-adoption; its revision requires independent checks.

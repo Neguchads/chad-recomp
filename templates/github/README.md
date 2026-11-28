@@ -36,3 +36,7 @@ Run python tools/preview_governance_adoption.py /path/to/consumer from the CHAD 
 ## Reviewed caller and adoption plan
 
 The central repository now provides a reusable metadata-only workflow at .github/workflows/governance-contract.yml and a dedicated compatibility workflow. Reference the reusable workflow by reviewed immutable SHA, and retain the native verification jobs. See ../../docs/GOVERNANCE_ADOPTION.md. The draft templates remain inactive until reviewed adoption.
+
+## CHAD self-adoption pilot
+
+The CHAD development branch stages seven master forms and PR template under .github, keeps the original toolchain form, and uses a local contact-link configuration. The master pack remains the canonical reusable source. The consistency test checks installed/master equality for shared files; config and Dependabot are local overlays. GitHub chooses issue forms from the default branch, so rendering is not established by staging or CI.
