@@ -1,0 +1,22 @@
+# Governance audit — initial adoption evidence
+
+Date: 2026-11-28. Scope: structural audit and draft master pack; not a certification.
+
+| Repository | Baseline | Findings |
+| --- | --- | --- |
+| CHAD Recomp | main b99ff2ab47bfaa10217105fb84592ed61815b055 | CSR, basic PR/toolchain templates, native validator and NAVI pilot; no development at audit time, now created; branch protection detail inaccessible (403). |
+| CDOS | main 33a699174d9aa401fcb66dafb0cd7aea5ad19d2b | Native forms and feature inventory; existing development diverges; preserve catalog and active controls. |
+| CCOD | publish/public-safe 3578409bf7f2220de8338dbedb5bdceef1535c49 | Publication boundary; do not change default branch or expose other refs. |
+| CSOTN | main c0a656d66f3663d2f646cdcca65ec3d66e16149a | Existing security and quality workflows; no feature inventory at inspected path. |
+
+## Evidence
+
+- Phase 2 commit 930ba9d2fc66b1967037b2444e94a77c5975c704: all eight observed check runs completed successfully (six CSR matrix checks on push/PR, NAVI reusable verify and NEF audit). See [push run](https://github.com/Neguchads/chad-recomp/actions/runs/46190104035) and [PR run](https://github.com/Neguchads/chad-recomp/actions/runs/46190110245). These results apply only to that revision.
+- Independent JavaScript structural cross-check against CDOS quality/features.json at the baseline above: 21 groups, 123 requirements, zero mismatches in required keys, identifier format/uniqueness, status vocabulary, source path format, issue-number type and evidence-array shape/uniqueness. Status counts: 57 documented_verified, 13 implemented, 2 beta, 3 partial, 33 planned, 15 unverified. This was not execution of the new Python validator, full JSON Schema validation, source existence verification or gameplay testing.
+- No consumer changes or administrative settings changed. GitHub rendering, dependency configuration, native workflow behavior and actual ruleset enforcement remain unverified.
+
+## Adoption preview
+
+Run python tools/preview_governance_adoption.py /path/to/consumer to produce a read-only JSON inventory of selected forms and PR template. It never writes to the consumer, applies rulesets or enables workflows. Existing files remain manual-review items, even where content could be migrated. Check other possible template locations and local controls before adoption. Review all nonselected artifacts separately.
+
+Next: independently review draft PR #7, validate real registry with Python, inspect consumer branch divergence, and prepare a separate opt-in CDOS adoption PR only after master pack approval.

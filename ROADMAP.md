@@ -20,3 +20,6 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 - [ ] Generalize Feature Assurance, validate across two profiles, and adopt through reviewed consumer PRs.
 
 - [ ] Validate the added six-profile catalog, dependency examples, structural tests and synthetic Feature Assurance fixtures in CI; GitHub rendering and real consumer migration remain open.
+
+- [x] Add read-only adoption preview and document initial consumer audit (implementation; latest tests pending at commit time).
+- [ ] Review actual GitHub form rendering, workflow semantics, real-registry Python validation and consumer rollout.
