@@ -13,3 +13,7 @@ Use project-native commands, deterministic outputs, scoped CI permissions and re
 
 ## Adoption
 Review the inactive master pack in templates/github. Record the version, profile, deviations, actual test results and rollback before enabling templates or workflows. The pack does not supersede existing CSR, NAVI or NEF policies. See issue #6 for open implementation and audit criteria.
+
+## Requirement and profile contracts
+
+See [Feature Assurance](docs/FEATURE_ASSURANCE.md) and [profile catalog](templates/github/profiles.json). Require project-native verification and evidence appropriate to each selected profile; an inactive example or metadata check is never a release gate. Keep release and ownership decisions subject to explicit review.

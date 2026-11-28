@@ -24,3 +24,7 @@ Stack-specific overlays (C/C++, Python, Node, Rust, .NET only when applicable), 
 - CDOS issue #67: illustrative checklist and matrix, not a normative baseline.
 
 Normative requirements remain in docs/STANDARD.md; see issue #6.
+
+## Phase 2 draft additions
+
+See profiles.json, profiles/, RELEASE_CHECKLIST.md, CODEOWNERS.md and workflows/reusable-contract.yml.example. The reusable example checks only the declared profile, never substitutes for native verification. Run python tools/validate_governance.py and python -m unittest discover -s tests -v. Structural checks do not prove GitHub rendering or YAML workflow semantics. Feature Assurance draft: ../../docs/FEATURE_ASSURANCE.md.

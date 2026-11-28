@@ -18,3 +18,5 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 - [ ] Review the inactive v0.1.0-draft master pack and validate issue forms, policy contracts and CI examples.
 - [ ] Add project profiles, reusable gates, dependency overlays, release guidance and migration tests.
 - [ ] Generalize Feature Assurance, validate across two profiles, and adopt through reviewed consumer PRs.
+
+- [ ] Validate the added six-profile catalog, dependency examples, structural tests and synthetic Feature Assurance fixtures in CI; GitHub rendering and real consumer migration remain open.

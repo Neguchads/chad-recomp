@@ -1,0 +1,25 @@
+# Inactive contract example: callers must run project-native verification separately.
+name: Governance metadata
+on:
+  workflow_call:
+    inputs:
+      profile:
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check declared profile
+        shell: bash
+        env:
+          PROFILE: ${{ inputs.profile }}
+        run: |
+          case "$PROFILE" in
+            cpp-cmake|python|node-typescript|rust|dotnet|documentation) ;;
+            *) echo "Unsupported profile"; exit 1 ;;
+          esac
+          echo "Profile declaration only; native verification is a separate required check."
