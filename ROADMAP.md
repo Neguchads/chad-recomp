@@ -11,3 +11,10 @@ No compatibility or schedule is guaranteed by this roadmap.
 ## Optional NEF adoption
 
 Use the existing roadmap and architecture references with the optional NEF mapping. Keep the original validator gate and domain-specific CSR requirements. Record handoff and evidence before reporting completion. This does not certify console support or require an AI provider.
+
+
+## Universal governance master pack (issue #6)
+
+- [ ] Review the inactive v0.1.0-draft master pack and validate issue forms, policy contracts and CI examples.
+- [ ] Add project profiles, reusable gates, dependency overlays, release guidance and migration tests.
+- [ ] Generalize Feature Assurance, validate across two profiles, and adopt through reviewed consumer PRs.

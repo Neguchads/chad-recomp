@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0-draft",
+  "integration": "development",
+  "release": "main",
+  "work_patterns": [
+    "feat/<issue>-<slug>",
+    "fix/<issue>-<slug>",
+    "docs/<issue>-<slug>",
+    "chore/<issue>-<slug>",
+    "security/<issue>-<slug>"
+  ],
+  "ruleset_intent": {
+    "require_pull_request": true,
+    "require_review": true,
+    "require_status_checks": true,
+    "block_force_push": true,
+    "block_deletion": true
+  },
+  "exceptions": "Document project publication branches and solo-maintainer review constraints; actual ruleset configuration requires separate approval."
+}

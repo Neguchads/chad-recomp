@@ -31,3 +31,8 @@ c6037185830f24770f856d4cd69791c686095bc5. Consumers: CDOS #59, CSOTN #19,
 CCOD #16. Keep external lookups disabled until independent review, owner
 authorization and live acceptance. No private material, file uploads or automatic
 publication. New final revisions require their own CI results.
+
+
+## Universal governance master pack (issue #6)
+
+Draft reference pack and governance policy prepared on development from `b99ff2ab47bfaa10217105fb84592ed61815b055`. Existing active workflows and toolchain template are preserved. The master CI example intentionally fails until configured. No runtime or template-rendering tests executed. Next: review pack, validate syntax and GitHub rendering, implement profile-specific checks and evidence registry, then adopt through reviewed PRs. Revert the draft commit if needed; no repository settings changed.

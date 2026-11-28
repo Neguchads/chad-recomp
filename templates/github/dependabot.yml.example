@@ -1,0 +1,15 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    groups:
+      action-minor-patch:
+        update-types:
+          - minor
+          - patch
+# Add ecosystem entries only for actual manifests and supported directories.
+# Major updates require individual review. Security updates follow GitHub's
+# default-branch behavior; do not assume target-branch redirects them.

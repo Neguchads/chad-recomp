@@ -1,0 +1,42 @@
+[
+  {
+    "name": "kind:bug",
+    "color": "b60205",
+    "description": "Incorrect behavior"
+  },
+  {
+    "name": "kind:feature",
+    "color": "1d76db",
+    "description": "User capability"
+  },
+  {
+    "name": "kind:task",
+    "color": "0e8a16",
+    "description": "Engineering work"
+  },
+  {
+    "name": "kind:research",
+    "color": "5319e7",
+    "description": "Feasibility investigation"
+  },
+  {
+    "name": "kind:audit",
+    "color": "bfdadc",
+    "description": "Evidence review"
+  },
+  {
+    "name": "kind:security",
+    "color": "d93f0b",
+    "description": "Public defensive work"
+  },
+  {
+    "name": "kind:initiative",
+    "color": "c5def5",
+    "description": "Coordinated deliverables"
+  },
+  {
+    "name": "status:blocked",
+    "color": "fbca04",
+    "description": "Dependency prevents progress"
+  }
+]

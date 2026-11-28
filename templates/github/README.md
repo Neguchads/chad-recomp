@@ -1,0 +1,26 @@
+# Master GitHub pack — 0.1.0 draft
+
+This original, inactive pack is a starting point for issue intake, PR review, branch policy, labels, CI and dependency management. GitHub does not load these files from this directory. Copy only selected, reviewed files to their active paths, preserve existing local templates, and validate them before default-branch promotion.
+
+The JSON-serialized issue forms use YAML-compatible syntax; GitHub form rendering has not yet been tested. The Actions example deliberately fails until the adopter supplies its native gate. Do not rename or enable it as-is. The Dependabot example supports Actions only; add actual manifest ecosystems after discovery. Branch policy is an intent document, not a GitHub ruleset payload. No rules are enforced merely by adding the file.
+
+## Adoption
+1. Inventory current branches, project-specific workflows, manifests and existing controls.
+2. Select forms and map labels; retain domain-specific forms such as toolchain proposals.
+3. Resolve default branch and integration strategy, including CCOD publication boundaries.
+4. Adapt native CI commands, pin reviewed actions, define required check names and test fork PR behavior.
+5. Apply rulesets, private vulnerability reporting and CODEOWNERS only after owner review. Never invent owners.
+6. Record the adopted pack version, deviations, verification results and rollback in the project handoff.
+7. Promote via reviewed PR; never auto-merge or auto-publish.
+
+## Planned extensions
+Stack-specific overlays (C/C++, Python, Node, Rust, .NET only when applicable), reusable workflow contracts, release and CODEOWNERS guidance, schema and rendering checks, migration/diff tool, Feature Assurance registry extraction. No implementation or conformance is claimed.
+
+## References (design concepts only)
+- GGLAGTEAM/nestjs-modulith at eb5db267407b698d0b94bf944c255af985e53f3a: bounded tasks, measurable acceptance and reusable gates.
+- Neguchads/navi-governance at 944497a3edae8f4ff6aeee805e5617bc7720444d: validation, impact and reversal.
+- Neguchads/navi-core at bfc6194b5cf38103adfd2b254fb5feca8c4da068: pinned reusable verification, profiles and bounded updates.
+- Neguchads/navi-githomepage at 090bf90aa6da69b10c617cfbe6b100044adccc6a: sanitized evidence and advisory inventories.
+- CDOS issue #67: illustrative checklist and matrix, not a normative baseline.
+
+Normative requirements remain in docs/STANDARD.md; see issue #6.
