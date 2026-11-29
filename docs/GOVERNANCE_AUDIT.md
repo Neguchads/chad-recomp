@@ -40,3 +40,7 @@ NAVI GitHomepage at 090bf90aa6da69b10c617cfbe6b100044adccc6a is a Node web/tooli
 ## Documentation completion candidate
 
 Prior rc.1 head b4e7595eb46fad1f3105445636217386afc57406 passed 12/12 observed checks. NAVI Core PR #39 head 916e1f47bc4fd7db51fd2b02634fce0a63589745 passed six verification jobs; four publication-related jobs skipped. Existing architecture, AGENTS, changelog, schemas and NEF references were reviewed before adding original documentation templates. rc.2 structural checks require independent CI. Actual chooser and ruleset enforcement remain unverified.
+
+## Review system candidate
+
+rc.2 head abc8584c261db1b1c39fbed439fbbb9e06be82c1 passed 12/12 observed checks. rc.3 adds local review-record validation and tests for stale revision/target, open findings, risk coverage, exception dates, duplicate IDs and false independence. It does not verify external evidence or enforce GitHub approvals. Check exact new head independently.

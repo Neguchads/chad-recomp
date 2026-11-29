@@ -1,4 +1,4 @@
-# Master GitHub pack — 0.1.0-rc.2 (proposed)
+# Master GitHub pack — 0.1.0-rc.3 (proposed)
 
 This original, inactive pack is a starting point for issue intake, PR review, branch policy, labels, CI and dependency management. GitHub does not load these files from this directory. Copy only selected, reviewed files to their active paths, preserve existing local templates, and validate them before default-branch promotion.
 
@@ -48,3 +48,7 @@ See CHANGELOG.md and ../../docs/BRANCH_ADMINISTRATION.md. PR #7 was merged befor
 ## Documentation companion
 
 The shared VERSION covers [documentation templates](../documentation/README.md) and the [documentation standard](../../docs/DOCUMENTATION_STANDARD.md). Material PRs link applicable ADR/specs, contracts and evidence. Rendering and administrative enforcement remain separate.
+
+## Engineering review companion
+
+See [review policy](../../docs/REVIEW_STANDARD.md), review/REVIEW_TEMPLATE.md and review/policy.json. Structured records use ../../schemas/chad.review.schema.json and ../../tools/validate_review.py. The review record validator checks declared policy and revision identity, not actual GitHub approvals. Native tests discover review regression tests automatically; no automatic merge or remote approval.

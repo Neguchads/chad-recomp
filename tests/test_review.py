@@ -60,6 +60,10 @@ class ReviewTests(unittest.TestCase):
         self.r["reviewer"]["identity"] = self.r["author"]
         self.assertTrue(assess(self.r)[0])
 
+    def test_pending_decision_is_not_ready(self):
+        self.r["decision"] = "review_pending"
+        self.assertIn("review decision is not ready for owner review", assess(self.r)[1])
+
     def test_invalid_shape(self):
         self.r["pull_request"] = True
         self.assertTrue(assess(self.r)[0])

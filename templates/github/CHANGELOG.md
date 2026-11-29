@@ -1,5 +1,9 @@
 # Master pack changelog
 
+## 0.1.0-rc.3 (proposed)
+
+Added risk-based engineering review, structured findings and revision-bound record validator, synthetic fixture and regression tests. Integrated review into PR and governance. No stable publication or administrative enforcement claimed.
+
 ## 0.1.0-rc.2 (proposed)
 
 Added original documentation templates, proportional documentation policy, PR traceability and structural tests. Prior candidate and pilot evidence recorded. No stable release or consumer promotion claimed.

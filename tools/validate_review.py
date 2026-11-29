@@ -100,6 +100,8 @@ def assess(record, expected_head=None, expected_base=None, expected_repository=N
                 blockers.append("expired exception: " + fid)
         elif finding["exception"] is not None:
             errors.append("unexpected exception: " + fid)
+    if record["decision"] != "ready_for_owner_review":
+        blockers.append("review decision is not ready for owner review")
     if record["decision"] == "ready_for_owner_review" and blockers:
         errors.append("ready decision conflicts with blockers")
     return errors, blockers

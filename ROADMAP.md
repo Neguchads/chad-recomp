@@ -46,3 +46,9 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 - [x] NAVI Core provisional pilot passed six verification checks; four publication jobs skipped.
 - [ ] Confirm rc.2 CI and owner review, actual form rendering and approved branch settings; stable publication is separate.
 - [ ] Resolve CDOS provenance and complete consumer rollout.
+
+## Engineering review system
+
+- [x] Add risk-based review policy, structured findings, review template, schema, validator and negative tests.
+- [x] Integrate review references into PR, agent instructions and governance; propose rc.3.
+- [ ] Verify rc.3 CI, independent maintainer review and optional consumer adoption. Administrative enforcement remains separate.

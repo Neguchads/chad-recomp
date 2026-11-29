@@ -42,7 +42,7 @@ Run with trusted current GitHub identifiers (example values refer only to the sy
 
     python tools/validate_review.py examples/review.json --head 2222222222222222222222222222222222222222 --base 1111111111111111111111111111111111111111 --repository example/synthetic-project --pr 1
 
-Use --as-of YYYY-MM-DD for exception expiry. The standard-library validator checks declared shape, area coverage, duplicates, stale revision/target, open findings and exception policy; it does not implement all JSON Schema semantics or inspect GitHub evidence, approve a PR, verify reviewer permissions, or enforce branch rules. A valid pending record is not an approval. Native CI, GitHub required review/threads and owner decisions are separate. Test discovery exercises the validator without a new service or token.
+Use --as-of YYYY-MM-DD for exception expiry. The standard-library validator checks declared shape, area coverage, duplicates, stale revision/target, open findings and exception policy; it does not implement all JSON Schema semantics or inspect GitHub evidence, approve a PR, verify reviewer permissions, or enforce branch rules. A structurally valid pending record returns blocked; even ready_for_owner_review is not an approval. Native CI, GitHub required review/threads and owner decisions are separate. Test discovery exercises the validator without a new service or token.
 
 ## Adoption and rollout
 

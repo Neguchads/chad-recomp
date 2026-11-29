@@ -12,10 +12,18 @@ What changes, what is excluded, and why:
 ## Impact and rollback
 Compatibility, security, data, licensing, release implications and reversal:
 
-## Review findings
-| Reviewer or check | Finding | Resolution or accepted exception |
-| --- | --- | --- |
-| | | |
+## Engineering review
+Risk (R0–R3) and rationale:
+Base / reviewed head SHA:
+Applicable review areas and actual evidence:
+
+| Finding ID | Severity | Location and evidence | Disposition / resolution |
+| --- | --- | --- | --- |
+| | | | |
+
+Reviewer identity and independence, limitations, owner decision and review references:
+
+Use the CHAD review standard (docs/REVIEW_STANDARD.md in the master repository); keep sensitive findings private. Re-evaluate changed revisions. Automated review is not human approval.
 
 ## Integration checklist
 - [ ] Scope and acceptance criteria reviewed

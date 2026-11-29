@@ -60,3 +60,7 @@ Observed PR #7 merged at 7a9968ff853340c2c3e751c387baf2fbcb913766; all 13 head a
 ## Governance phase 7 — documentation completion
 
 rc.1 head b4e7595eb46fad1f3105445636217386afc57406 passed 12/12 observed checks. NAVI Core PR #39 head 916e1f47bc4fd7db51fd2b02634fce0a63589745 passed six verification checks; four publication jobs skipped. Added original documentation companion, proportional policy, PR traceability, version 0.1.0-rc.2 and structural tests. Existing paths and notices retained. Latest CI and owner review remain required. No stable release, merge, admin setting or CDOS change in this increment. Remaining external acceptance: actual chooser, rulesets, private disclosure route, CDOS provenance and separate rollout.
+
+## Governance phase 8 — review system
+
+Previous rc.2 head abc8584c261db1b1c39fbed439fbbb9e06be82c1 passed 12/12 checks. Added original review standard, structured policy/schema, synthetic example, validator and tests, integrated master/installed PR templates and governance, proposed 0.1.0-rc.3 on development. Review records are advisory, not GitHub approval or authenticated evidence. Latest CI needs independent confirmation. No consumer changes, settings changes, merge or release. Next: review rc.3 and verify native checks and real review workflow before rollout.

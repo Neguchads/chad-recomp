@@ -43,3 +43,7 @@ The canonical master pack lives in templates/github. Record version, immutable c
 ## Architecture and documentation
 
 Apply the [documentation standard](docs/DOCUMENTATION_STANDARD.md) proportionately; use [original templates](templates/documentation/README.md). Record significant decisions, boundaries, contracts and actual evidence without duplicating authoritative sources.
+
+## Engineering review
+
+Use the [review standard](docs/REVIEW_STANDARD.md) and risk-based review areas. Bind findings and evidence to the exact base/head; review changes after new commits. Native GitHub review submissions remain authoritative. The local record validator is advisory and cannot establish human approval or administrative enforcement.
