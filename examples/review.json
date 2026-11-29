@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "repository": "example/synthetic-project",
+  "pull_request": 1,
+  "base_sha": "1111111111111111111111111111111111111111",
+  "head_sha": "2222222222222222222222222222222222222222",
+  "author": "synthetic-author",
+  "risk": "R0",
+  "risk_rationale": "Synthetic documentation-only example; no actual PR.",
+  "reviewer": {
+    "identity": "example-agent",
+    "kind": "automated",
+    "relationship": "unknown"
+  },
+  "areas": [
+    {
+      "area": "scope",
+      "result": "pass",
+      "evidence": "Synthetic fixture, not actual verification."
+    },
+    {
+      "area": "provenance",
+      "result": "pass",
+      "evidence": "Synthetic fixture, not actual verification."
+    },
+    {
+      "area": "documentation",
+      "result": "pass",
+      "evidence": "Synthetic fixture, not actual verification."
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "Synthetic example; identities and evidence are fictional."
+  ],
+  "decision": "ready_for_owner_review"
+}
