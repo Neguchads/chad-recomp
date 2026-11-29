@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0-draft",
+  "version": "0.1.0-rc.1",
   "integration": "development",
   "release": "main",
   "work_patterns": [

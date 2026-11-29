@@ -52,3 +52,7 @@ Commit b4879526ce83ffe5ba12fcf502d04c20d19c3109 had eight successful observed ch
 ## Governance phase 5
 
 Phase 4 commit 3384ce9beacd8bdf3952007f338b99185d84afd4 passed all 12 observed checks including real pinned CDOS inventory validation. Staged CHAD self-adoption in .github on development, retaining the toolchain template; added Actions-only Dependabot, pinned the existing CSR matrix actions without changing the matrix/test commands, and added master/installed consistency tests. No new default-branch adoption or release is claimed; GitHub form rendering and new-revision CI remain pending. CDOS legacy development contains tracked .dospatch additions inconsistent with the current main manual-import policy; do not merge or redistribute pending creator provenance review. See GOVERNANCE_ADOPTION.md. No consumer files or branches changed.
+
+## Governance phase 6 — post-merge candidate
+
+Observed PR #7 merged at 7a9968ff853340c2c3e751c387baf2fbcb913766; all 13 head and eight merge-commit checks succeeded. Development was one merge commit behind with identical tree; the follow-up uses main as parent and advances development without force. Drafted rc.1, risk and ownership policy, branch administration guidance and a second public project profile review. The latest candidate needs independent CI and review; no tag, release, consumer edit or settings change. GitHub form chooser fetch unavailable (404); owner must inspect actual rendering. CDOS legacy patch provenance remains unresolved. See GOVERNANCE_AUDIT.md and BRANCH_ADMINISTRATION.md.

@@ -30,3 +30,11 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 - [x] Dedicated compatibility CI passed on commit 3384ce9beacd8bdf3952007f338b99185d84afd4 (12 observed successful checks).
 - [x] Stage self-adoption of forms, PR template and Actions-only Dependabot on CHAD development; latest revision checks and default-branch rendering pending.
 - [ ] Resolve CDOS licensing/provenance and reconcile divergent development history without introducing legacy bundled patches into main. Pilot adoption remains blocked.
+
+## Release-candidate follow-up
+
+- [x] PR #7 merged; self-adoption files present on main, 13/13 head and 8/8 merge-commit observed checks successful.
+- [x] Review distinct public Node profile alongside CDOS (read-only design review).
+- [x] Draft ownership, risk, exceptions and release gates plus branch administration guidance.
+- [ ] Review proposed 0.1.0-rc.1 and its latest CI; verify chooser manually and configure approved branch rules.
+- [ ] Approve immutable stable pack version; prepare separate consumer adoption PRs. CDOS provenance blocker remains.

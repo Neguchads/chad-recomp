@@ -11,6 +11,8 @@ MUST include README, license scope, third-party notices, contribution instructio
 
 Optional distribution branding SHOULD follow [the official press badge convention](PRESS-BADGES.md) where applicable; a developer badge is not a conformance or release certification.
 
+The shared [CHAD governance process](../GOVERNANCE.md) and [Feature Assurance contract](FEATURE_ASSURANCE.md) supplement CSR; use applicable profiles and documented exceptions without replacing domain-specific requirements.
+
 ## CSR-02 Input and reproducibility
 MUST identify authorized inputs by revision, size and SHA-256; reject mismatched inputs before generation. Pin toolchain revisions and dependency lockfiles. Record host OS, compiler, flags and generated output hashes. Separate immutable source/install from writable data. Use synthetic or redistributable fixtures in public CI.
 

@@ -28,3 +28,11 @@ All eight observed checks at b4879526ce83ffe5ba12fcf502d04c20d19c3109 passed (CS
 ## Phase 4 verification
 
 Commit 3384ce9beacd8bdf3952007f338b99185d84afd4: all 12 observed checks completed successfully, including both compatibility jobs, reusable metadata contract calls, CSR OS matrix and NAVI/NEF. Compatibility runs 46191533911 and 46191530074 validate the real pinned public CDOS inventory with Python, blob identity, expected counts and deterministic output check. This is not gameplay validation. Phase 5 stages CHAD self-adoption; its revision requires independent checks.
+
+## Phase 5 integration and release-candidate review
+
+PR #7 merged at 2026-11-29T00:10:16Z (2026-11-28 21:10 BRT); head bac93b24929e9a5252e8b05aaa5ffc7a68877f12 had 13 successful observed checks. Main merge commit 7a9968ff853340c2c3e751c387baf2fbcb913766 had eight successful observed checks, including CSR OS matrix, compatibility, metadata and Dependabot. Main/development trees matched; no rulesets returned and both branch records indicated protected=false. GitHub issue chooser fetch through the connector returned 404; actual rendering remains unverified. No rule changes.
+
+### Distinct public project profile review
+
+NAVI GitHomepage at 090bf90aa6da69b10c617cfbe6b100044adccc6a is a Node web/tooling project. Read package scripts, native test workflow, contributor policy, feature form and Dependabot. The existing Node 22 workflow runs npm ci --ignore-scripts, tests, ESLint, benchmarks and format checks; retain those native checks, existing labels and dependency configuration. The universal form fields and acceptance/rollback model map to its contributor policy without requiring game-specific fixtures. Add missing maintainer forms only after review; existing community forms remain local overlays. This is a read-only design/profile comparison, not execution or actual adoption. CDOS real registry compatibility was independently verified by CI; CDOS legacy-branch provenance blocker remains.

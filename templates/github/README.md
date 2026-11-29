@@ -1,4 +1,4 @@
-# Master GitHub pack — 0.1.0 draft
+# Master GitHub pack — 0.1.0-rc.1 (proposed)
 
 This original, inactive pack is a starting point for issue intake, PR review, branch policy, labels, CI and dependency management. GitHub does not load these files from this directory. Copy only selected, reviewed files to their active paths, preserve existing local templates, and validate them before default-branch promotion.
 
@@ -13,8 +13,8 @@ The JSON-serialized issue forms use YAML-compatible syntax; GitHub form renderin
 6. Record the adopted pack version, deviations, verification results and rollback in the project handoff.
 7. Promote via reviewed PR; never auto-merge or auto-publish.
 
-## Planned extensions
-Stack-specific overlays (C/C++, Python, Node, Rust, .NET only when applicable), reusable workflow contracts, release and CODEOWNERS guidance, schema and rendering checks, migration/diff tool, Feature Assurance registry extraction. No implementation or conformance is claimed.
+## Remaining work
+Confirm actual form rendering, administrative branch enforcement, native consumer adoption and workflow compatibility on each target. Existing structural tests and examples are not a conformance certification.
 
 ## References (design concepts only)
 - GGLAGTEAM/nestjs-modulith at eb5db267407b698d0b94bf944c255af985e53f3a: bounded tasks, measurable acceptance and reusable gates.
@@ -40,3 +40,7 @@ The central repository now provides a reusable metadata-only workflow at .github
 ## CHAD self-adoption pilot
 
 The CHAD development branch stages seven master forms and PR template under .github, keeps the original toolchain form, and uses a local contact-link configuration. The master pack remains the canonical reusable source. The consistency test checks installed/master equality for shared files; config and Dependabot are local overlays. GitHub chooses issue forms from the default branch, so rendering is not established by staging or CI.
+
+## Release candidate
+
+See CHANGELOG.md and ../../docs/BRANCH_ADMINISTRATION.md. PR #7 was merged before this candidate; the installed forms are present on main. The master files are still reference files, and GitHub rendering requires a separate manual check. The candidate is not a stable release.
