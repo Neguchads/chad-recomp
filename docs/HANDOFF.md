@@ -31,3 +31,24 @@ c6037185830f24770f856d4cd69791c686095bc5. Consumers: CDOS #59, CSOTN #19,
 CCOD #16. Keep external lookups disabled until independent review, owner
 authorization and live acceptance. No private material, file uploads or automatic
 publication. New final revisions require their own CI results.
+
+
+## Universal governance master pack (issue #6)
+
+Draft reference pack and governance policy prepared on development from `b99ff2ab47bfaa10217105fb84592ed61815b055`. Existing active workflows and toolchain template are preserved. The master CI example intentionally fails until configured. No runtime or template-rendering tests executed. Next: review pack, validate syntax and GitHub rendering, implement profile-specific checks and evidence registry, then adopt through reviewed PRs. Revert the draft commit if needed; no repository settings changed.
+
+## Governance phase 2
+
+Added six profile definitions, inactive dependency/reusable CI examples, release and ownership guidance, structural validator, generic Feature Assurance schema/validator/summary, synthetic game and tooling fixtures, and negative tests. Existing CSR test discovery should run the new tests. No local execution or CI outcome is asserted at commit time. Next: inspect PR #7 checks, resolve findings, test real consumer inventory, review form rendering and workflow syntax, implement adoption diff tooling. No active consumer workflows or settings changed.
+
+## Governance phase 3
+
+Phase 2 commit `930ba9d2fc66b1967037b2444e94a77c5975c704` had eight successful observed checks. See [GOVERNANCE_AUDIT.md](GOVERNANCE_AUDIT.md) for evidence and independent CDOS inventory comparison. Added a read-only adoption preview and tests; the new revision requires its own CI outcome. No consumer change or merge. Next: inspect the latest PR #7 checks and review real GitHub rendering, workflow semantics and CDOS development divergence before adoption.
+
+## Governance phase 4
+
+Commit b4879526ce83ffe5ba12fcf502d04c20d19c3109 had eight successful observed checks. Added dedicated compatibility CI using the pinned public CDOS registry only, Git blob identity and expected counts, reusable metadata workflow, inventory regression tests and a case-insensitive PR template preview correction. New revision CI remains unverified at commit time. See GOVERNANCE_ADOPTION.md for divergent CDOS branches and rollback constraints. No consumer refs, settings, release or active game workflows changed.
+
+## Governance phase 5
+
+Phase 4 commit 3384ce9beacd8bdf3952007f338b99185d84afd4 passed all 12 observed checks including real pinned CDOS inventory validation. Staged CHAD self-adoption in .github on development, retaining the toolchain template; added Actions-only Dependabot, pinned the existing CSR matrix actions without changing the matrix/test commands, and added master/installed consistency tests. No new default-branch adoption or release is claimed; GitHub form rendering and new-revision CI remain pending. CDOS legacy development contains tracked .dospatch additions inconsistent with the current main manual-import policy; do not merge or redistribute pending creator provenance review. See GOVERNANCE_ADOPTION.md. No consumer files or branches changed.

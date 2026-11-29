@@ -11,3 +11,22 @@ No compatibility or schedule is guaranteed by this roadmap.
 ## Optional NEF adoption
 
 Use the existing roadmap and architecture references with the optional NEF mapping. Keep the original validator gate and domain-specific CSR requirements. Record handoff and evidence before reporting completion. This does not certify console support or require an AI provider.
+
+
+## Universal governance master pack (issue #6)
+
+- [ ] Review the inactive v0.1.0-draft master pack and validate issue forms, policy contracts and CI examples.
+- [ ] Add project profiles, reusable gates, dependency overlays, release guidance and migration tests.
+- [ ] Generalize Feature Assurance, validate across two profiles, and adopt through reviewed consumer PRs.
+
+- [ ] Validate the added six-profile catalog, dependency examples, structural tests and synthetic Feature Assurance fixtures in CI; GitHub rendering and real consumer migration remain open.
+
+- [x] Add read-only adoption preview and document initial consumer audit (implementation; latest tests pending at commit time).
+- [ ] Review actual GitHub form rendering, workflow semantics, real-registry Python validation and consumer rollout.
+
+- [x] Add pinned consumer inventory compatibility workflow and reusable metadata contract; review CI at the new commit before marking validation complete.
+- [ ] Review CDOS divergent development history, approve master version, and prepare non-destructive pilot adoption.
+
+- [x] Dedicated compatibility CI passed on commit 3384ce9beacd8bdf3952007f338b99185d84afd4 (12 observed successful checks).
+- [x] Stage self-adoption of forms, PR template and Actions-only Dependabot on CHAD development; latest revision checks and default-branch rendering pending.
+- [ ] Resolve CDOS licensing/provenance and reconcile divergent development history without introducing legacy bundled patches into main. Pilot adoption remains blocked.

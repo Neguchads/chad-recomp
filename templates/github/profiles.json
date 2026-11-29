@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "profiles": [
+    {
+      "id": "cpp-cmake",
+      "ecosystems": [],
+      "manifests": [
+        "CMakeLists.txt"
+      ],
+      "verification": [
+        "Configure a clean CMake build using reviewed toolchain and preset",
+        "Build configured targets",
+        "Run CTest where tests exist; record missing runtime coverage"
+      ],
+      "notes": "No universal package manager. Add vcpkg, Conan or submodule policy only if present and supported."
+    },
+    {
+      "id": "python",
+      "ecosystems": [
+        {
+          "name": "pip",
+          "manifests": [
+            "pyproject.toml",
+            "requirements.txt"
+          ],
+          "notes": "Confirm dependency resolution and lock strategy."
+        }
+      ],
+      "manifests": [
+        "pyproject.toml",
+        "requirements.txt"
+      ],
+      "verification": [
+        "Install reviewed locked dependencies into isolated environment",
+        "Run the project test and lint commands",
+        "Build distribution if applicable"
+      ],
+      "notes": "Do not assume pytest or a specific build backend."
+    },
+    {
+      "id": "node-typescript",
+      "ecosystems": [
+        {
+          "name": "npm",
+          "manifests": [
+            "package.json"
+          ],
+          "notes": "Select npm, pnpm or Yarn from lockfile; do not switch managers."
+        }
+      ],
+      "manifests": [
+        "package.json"
+      ],
+      "verification": [
+        "Install from existing lockfile with frozen semantics",
+        "Run declared lint, typecheck, test and build scripts where applicable"
+      ],
+      "notes": "Do not assume a framework or Node version."
+    },
+    {
+      "id": "rust",
+      "ecosystems": [
+        {
+          "name": "cargo",
+          "manifests": [
+            "Cargo.toml"
+          ],
+          "notes": "Inspect workspace root and lockfile policy."
+        }
+      ],
+      "manifests": [
+        "Cargo.toml"
+      ],
+      "verification": [
+        "Run formatting, lint, build and tests using pinned toolchain and applicable features",
+        "Record target and lock policy"
+      ],
+      "notes": "Use project-defined targets and features."
+    },
+    {
+      "id": "dotnet",
+      "ecosystems": [
+        {
+          "name": "nuget",
+          "manifests": [
+            "*.csproj",
+            "*.fsproj",
+            "*.sln"
+          ],
+          "notes": "Resolve actual solution and project paths before configuring updates."
+        }
+      ],
+      "manifests": [
+        "*.csproj",
+        "*.fsproj",
+        "*.sln"
+      ],
+      "verification": [
+        "Restore with reviewed SDK and dependency policy",
+        "Build and test applicable solution/project"
+      ],
+      "notes": "Do not infer support for a specific runtime or OS."
+    },
+    {
+      "id": "documentation",
+      "ecosystems": [],
+      "manifests": [],
+      "verification": [
+        "Validate Markdown links and structured contracts as applicable",
+        "Check generated outputs for drift"
+      ],
+      "notes": "No application runtime claim."
+    }
+  ]
+}

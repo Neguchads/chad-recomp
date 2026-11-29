@@ -1,0 +1,11 @@
+# Inactive example. Resolve the real manifest directory and review existing entries.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 3
+    groups:
+      routine-minor-patch:
+        update-types: [minor, patch]

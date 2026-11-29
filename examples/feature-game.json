@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "b99ff2ab47bfaa10217105fb84592ed61815b055",
+  "baseline_release": "synthetic-example",
+  "method": "Synthetic contract fixture; no project or runtime verification claimed.",
+  "groups": [
+    {
+      "id": "RENDER",
+      "name": "Game rendering",
+      "features": [
+        {
+          "id": "RENDER-001",
+          "name": "Renderer verification",
+          "status": "planned",
+          "source": "docs/STANDARD.md",
+          "issue": null,
+          "acceptance": "Record observable verification with revision and limitations.",
+          "runtime_evidence": []
+        }
+      ]
+    }
+  ]
+}
