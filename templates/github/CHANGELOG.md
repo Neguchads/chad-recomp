@@ -1,5 +1,9 @@
 # Master pack changelog
 
+## 0.1.0-rc.4 (proposed)
+
+Add RecompLauncher distribution policy, release review checklist and advisory manifest audit with tests. No official schema, runtime or release certification claimed.
+
 ## 0.1.0-rc.3 (proposed)
 
 Added risk-based engineering review, structured findings and revision-bound record validator, synthetic fixture and regression tests. Integrated review into PR and governance. No stable publication or administrative enforcement claimed.

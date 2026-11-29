@@ -1,4 +1,4 @@
-# Master GitHub pack — 0.1.0-rc.3 (proposed)
+# Master GitHub pack — 0.1.0-rc.4 (proposed)
 
 This original, inactive pack is a starting point for issue intake, PR review, branch policy, labels, CI and dependency management. GitHub does not load these files from this directory. Copy only selected, reviewed files to their active paths, preserve existing local templates, and validate them before default-branch promotion.
 
@@ -52,3 +52,7 @@ The shared VERSION covers [documentation templates](../documentation/README.md) 
 ## Engineering review companion
 
 See [review policy](../../docs/REVIEW_STANDARD.md), review/REVIEW_TEMPLATE.md and review/policy.json. Structured records use ../../schemas/chad.review.schema.json and ../../tools/validate_review.py. The review record validator checks declared policy and revision identity, not actual GitHub approvals. Native tests discover review regression tests automatically; no automatic merge or remote approval.
+
+## Launcher distribution companion
+
+For applicable games, use [distribution standard](../../docs/RECOMPLAUNCHER_STANDARD.md) and recomplauncher/RELEASE_REVIEW.md. Local aggregate audit is advisory, not official schema validation or runtime certification.

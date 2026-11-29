@@ -64,3 +64,7 @@ rc.1 head b4e7595eb46fad1f3105445636217386afc57406 passed 12/12 observed checks.
 ## Governance phase 8 — review system
 
 Previous rc.2 head abc8584c261db1b1c39fbed439fbbb9e06be82c1 passed 12/12 checks. Added original review standard, structured policy/schema, synthetic example, validator and tests, integrated master/installed PR templates and governance, proposed 0.1.0-rc.3 on development. Review records are advisory, not GitHub approval or authenticated evidence. Latest CI needs independent confirmation. No consumer changes, settings changes, merge or release. Next: review rc.3 and verify native checks and real review workflow before rollout.
+
+## Launcher distribution increment
+
+rc.3 head 12b4eff0e13d707cf40539f5b3c54cd2f08e0be3 passed 12/12 observed checks. Added original RecompLauncher integration standard, release checklist, read-only aggregate audit and tests (issue #9), using official SDK e6430cab and CDOS reference 33a6991. Latest CI requires independent verification. CSOTN legacy game field and CDOS guide setting-count drift require consumer review. CCOD public-safe path missing; no other branch exposure. No game files, consumer changes, release or catalog changes. Official schema and actual launcher/runtime tests remain outstanding. NAVI Core #40 tracks visualization integration.

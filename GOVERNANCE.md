@@ -47,3 +47,7 @@ Apply the [documentation standard](docs/DOCUMENTATION_STANDARD.md) proportionate
 ## Engineering review
 
 Use the [review standard](docs/REVIEW_STANDARD.md) and risk-based review areas. Bind findings and evidence to the exact base/head; review changes after new commits. Native GitHub review submissions remain authoritative. The local record validator is advisory and cannot establish human approval or administrative enforcement.
+
+## Distribution integration
+
+Review applicable [RecompLauncher SDK integration](docs/RECOMPLAUNCHER_STANDARD.md) and publish only independently verified, sanitized distribution evidence. Catalog approval is separate from engineering review.

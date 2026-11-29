@@ -52,3 +52,9 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 - [x] Add risk-based review policy, structured findings, review template, schema, validator and negative tests.
 - [x] Integrate review references into PR, agent instructions and governance; propose rc.3.
 - [ ] Verify rc.3 CI, independent maintainer review and optional consumer adoption. Administrative enforcement remains separate.
+
+## Launcher distribution standard (#9)
+
+- [x] Audit official SDK and CDOS/CSOTN/public-safe CCOD manifest surfaces; add policy, checklist and offline aggregate audit tests.
+- [ ] Verify new CI, official pinned schema against actual artifacts, consumer runtime/settings and launcher smoke; adopt through reviewed PRs.
+- [ ] Integrate reviewed distribution evidence into NAVI Core #40 and public portfolio without duplicating source registries.

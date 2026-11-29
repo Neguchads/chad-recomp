@@ -43,3 +43,7 @@ L0: documented manifest and license/input policy. L1: reproducible build, smoke/
 ## Documentation reference
 
 The [CHAD documentation standard](DOCUMENTATION_STANDARD.md) supplements CSR with original templates for decisions, architecture, agent instructions, data contracts, evidence and handoff. Preserve local paths.
+
+## External launcher integration
+
+For applicable distribution profiles, follow [CHAD RecompLauncher integration](RECOMPLAUNCHER_STANDARD.md). Official SDK schema and real artifact/runtime verification remain separate from CSR and local policy audit.
