@@ -36,3 +36,7 @@ PR #7 merged at 2026-11-29T00:10:16Z (2026-11-28 21:10 BRT); head bac93b24929e9a
 ### Distinct public project profile review
 
 NAVI GitHomepage at 090bf90aa6da69b10c617cfbe6b100044adccc6a is a Node web/tooling project. Read package scripts, native test workflow, contributor policy, feature form and Dependabot. The existing Node 22 workflow runs npm ci --ignore-scripts, tests, ESLint, benchmarks and format checks; retain those native checks, existing labels and dependency configuration. The universal form fields and acceptance/rollback model map to its contributor policy without requiring game-specific fixtures. Add missing maintainer forms only after review; existing community forms remain local overlays. This is a read-only design/profile comparison, not execution or actual adoption. CDOS real registry compatibility was independently verified by CI; CDOS legacy-branch provenance blocker remains.
+
+## Documentation completion candidate
+
+Prior rc.1 head b4e7595eb46fad1f3105445636217386afc57406 passed 12/12 observed checks. NAVI Core PR #39 head 916e1f47bc4fd7db51fd2b02634fce0a63589745 passed six verification jobs; four publication-related jobs skipped. Existing architecture, AGENTS, changelog, schemas and NEF references were reviewed before adding original documentation templates. rc.2 structural checks require independent CI. Actual chooser and ruleset enforcement remain unverified.

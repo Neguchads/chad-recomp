@@ -56,3 +56,7 @@ Phase 4 commit 3384ce9beacd8bdf3952007f338b99185d84afd4 passed all 12 observed c
 ## Governance phase 6 — post-merge candidate
 
 Observed PR #7 merged at 7a9968ff853340c2c3e751c387baf2fbcb913766; all 13 head and eight merge-commit checks succeeded. Development was one merge commit behind with identical tree; the follow-up uses main as parent and advances development without force. Drafted rc.1, risk and ownership policy, branch administration guidance and a second public project profile review. The latest candidate needs independent CI and review; no tag, release, consumer edit or settings change. GitHub form chooser fetch unavailable (404); owner must inspect actual rendering. CDOS legacy patch provenance remains unresolved. See GOVERNANCE_AUDIT.md and BRANCH_ADMINISTRATION.md.
+
+## Governance phase 7 — documentation completion
+
+rc.1 head b4e7595eb46fad1f3105445636217386afc57406 passed 12/12 observed checks. NAVI Core PR #39 head 916e1f47bc4fd7db51fd2b02634fce0a63589745 passed six verification checks; four publication jobs skipped. Added original documentation companion, proportional policy, PR traceability, version 0.1.0-rc.2 and structural tests. Existing paths and notices retained. Latest CI and owner review remain required. No stable release, merge, admin setting or CDOS change in this increment. Remaining external acceptance: actual chooser, rulesets, private disclosure route, CDOS provenance and separate rollout.

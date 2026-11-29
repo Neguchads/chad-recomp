@@ -1,4 +1,4 @@
-# Master GitHub pack — 0.1.0-rc.1 (proposed)
+# Master GitHub pack — 0.1.0-rc.2 (proposed)
 
 This original, inactive pack is a starting point for issue intake, PR review, branch policy, labels, CI and dependency management. GitHub does not load these files from this directory. Copy only selected, reviewed files to their active paths, preserve existing local templates, and validate them before default-branch promotion.
 
@@ -44,3 +44,7 @@ The CHAD development branch stages seven master forms and PR template under .git
 ## Release candidate
 
 See CHANGELOG.md and ../../docs/BRANCH_ADMINISTRATION.md. PR #7 was merged before this candidate; the installed forms are present on main. The master files are still reference files, and GitHub rendering requires a separate manual check. The candidate is not a stable release.
+
+## Documentation companion
+
+The shared VERSION covers [documentation templates](../documentation/README.md) and the [documentation standard](../../docs/DOCUMENTATION_STANDARD.md). Material PRs link applicable ADR/specs, contracts and evidence. Rendering and administrative enforcement remain separate.

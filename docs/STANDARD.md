@@ -39,3 +39,7 @@ AGENTS.md SHOULD contain build/test commands, architecture boundaries, safety an
 
 ## Conformance levels
 L0: documented manifest and license/input policy. L1: reproducible build, smoke/regression evidence. L2: tested distribution, updates, saves and compatibility. L3: differential/performance evidence (as applicable), security/provenance and extension contracts. Each level requires previous levels; mark N/A with rationale. A passing manifest is not a conformance certification.
+
+## Documentation reference
+
+The [CHAD documentation standard](DOCUMENTATION_STANDARD.md) supplements CSR with original templates for decisions, architecture, agent instructions, data contracts, evidence and handoff. Preserve local paths.

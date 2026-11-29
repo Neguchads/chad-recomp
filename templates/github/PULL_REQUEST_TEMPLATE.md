@@ -1,5 +1,5 @@
 ## Purpose and traceability
-Related issue, requirement, baseline and target branch:
+Related issue, requirement, specification/ADR (if material), baseline and target branch:
 
 ## Change and boundaries
 What changes, what is excluded, and why:

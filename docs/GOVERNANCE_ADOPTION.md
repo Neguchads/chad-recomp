@@ -24,3 +24,7 @@ Read-only comparison main...development confirmed four unique commits: 1b471270c
 ## CHAD self-adoption
 
 Stage master forms and PR template on development first, preserving the existing toolchain template and configuring local security links. Test installed/master equality, keep the default branch unchanged until review, and confirm the GitHub chooser after promotion. Actions-only Dependabot is staged because the project currently has no supported language lockfile update configuration in scope. No automated merge or ruleset changes.
+
+## Documentation companion
+
+The shared pack version covers both templates/github and templates/documentation. Map existing decision, architecture, agent, schema and changelog files; never replace them indiscriminately. NAVI Core provisional pilot from merged draft passed six verification jobs; four publication jobs skipped. It does not yet adopt rc.2. CDOS provenance blocker unchanged.

@@ -39,3 +39,7 @@ Use native commands, deterministic outputs, scoped CI permissions and reviewed d
 ## Adoption
 
 The canonical master pack lives in templates/github. Record version, immutable commit, selected profiles, local deviations, actual test results and rollback before consumer adoption. Preserve native controls and CSR, NAVI and NEF contracts. See [Feature Assurance](docs/FEATURE_ASSURANCE.md), [adoption guidance](docs/GOVERNANCE_ADOPTION.md) and issue #6.
+
+## Architecture and documentation
+
+Apply the [documentation standard](docs/DOCUMENTATION_STANDARD.md) proportionately; use [original templates](templates/documentation/README.md). Record significant decisions, boundaries, contracts and actual evidence without duplicating authoritative sources.

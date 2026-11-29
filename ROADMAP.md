@@ -38,3 +38,11 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 - [x] Draft ownership, risk, exceptions and release gates plus branch administration guidance.
 - [ ] Review proposed 0.1.0-rc.1 and its latest CI; verify chooser manually and configure approved branch rules.
 - [ ] Approve immutable stable pack version; prepare separate consumer adoption PRs. CDOS provenance blocker remains.
+
+## Documentation completion candidate
+
+- [x] Add original documentation templates informed by ADR, C4, AGENTS.md, JSON Schema, Diataxis and Keep a Changelog.
+- [x] Add applicability guidance, traceability and structural regression tests.
+- [x] NAVI Core provisional pilot passed six verification checks; four publication jobs skipped.
+- [ ] Confirm rc.2 CI and owner review, actual form rendering and approved branch settings; stable publication is separate.
+- [ ] Resolve CDOS provenance and complete consumer rollout.
