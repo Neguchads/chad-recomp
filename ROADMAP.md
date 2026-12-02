@@ -30,3 +30,31 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 - [x] Dedicated compatibility CI passed on commit 3384ce9beacd8bdf3952007f338b99185d84afd4 (12 observed successful checks).
 - [x] Stage self-adoption of forms, PR template and Actions-only Dependabot on CHAD development; latest revision checks and default-branch rendering pending.
 - [ ] Resolve CDOS licensing/provenance and reconcile divergent development history without introducing legacy bundled patches into main. Pilot adoption remains blocked.
+
+## Release-candidate follow-up
+
+- [x] PR #7 merged; self-adoption files present on main, 13/13 head and 8/8 merge-commit observed checks successful.
+- [x] Review distinct public Node profile alongside CDOS (read-only design review).
+- [x] Draft ownership, risk, exceptions and release gates plus branch administration guidance.
+- [ ] Review proposed 0.1.0-rc.1 and its latest CI; verify chooser manually and configure approved branch rules.
+- [ ] Approve immutable stable pack version; prepare separate consumer adoption PRs. CDOS provenance blocker remains.
+
+## Documentation completion candidate
+
+- [x] Add original documentation templates informed by ADR, C4, AGENTS.md, JSON Schema, Diataxis and Keep a Changelog.
+- [x] Add applicability guidance, traceability and structural regression tests.
+- [x] NAVI Core provisional pilot passed six verification checks; four publication jobs skipped.
+- [ ] Confirm rc.2 CI and owner review, actual form rendering and approved branch settings; stable publication is separate.
+- [ ] Resolve CDOS provenance and complete consumer rollout.
+
+## Engineering review system
+
+- [x] Add risk-based review policy, structured findings, review template, schema, validator and negative tests.
+- [x] Integrate review references into PR, agent instructions and governance; propose rc.3.
+- [ ] Verify rc.3 CI, independent maintainer review and optional consumer adoption. Administrative enforcement remains separate.
+
+## Launcher distribution standard (#9)
+
+- [x] Audit official SDK and CDOS/CSOTN/public-safe CCOD manifest surfaces; add policy, checklist and offline aggregate audit tests.
+- [ ] Verify new CI, official pinned schema against actual artifacts, consumer runtime/settings and launcher smoke; adopt through reviewed PRs.
+- [ ] Integrate reviewed distribution evidence into NAVI Core #40 and public portfolio without duplicating source registries.

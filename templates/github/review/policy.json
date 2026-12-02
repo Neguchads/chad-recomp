@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "areas": [
+    "scope",
+    "correctness",
+    "architecture",
+    "security",
+    "provenance",
+    "tests",
+    "documentation",
+    "rollback",
+    "release"
+  ],
+  "risk_requirements": {
+    "R0": [
+      "scope",
+      "provenance",
+      "documentation"
+    ],
+    "R1": [
+      "scope",
+      "correctness",
+      "provenance",
+      "tests",
+      "documentation",
+      "rollback"
+    ],
+    "R2": [
+      "scope",
+      "correctness",
+      "architecture",
+      "security",
+      "provenance",
+      "tests",
+      "documentation",
+      "rollback",
+      "release"
+    ],
+    "R3": [
+      "scope",
+      "correctness",
+      "architecture",
+      "security",
+      "provenance",
+      "tests",
+      "documentation",
+      "rollback",
+      "release"
+    ]
+  },
+  "severity": [
+    "critical",
+    "high",
+    "medium",
+    "low",
+    "note"
+  ],
+  "dispositions": [
+    "open",
+    "resolved",
+    "accepted_exception"
+  ],
+  "area_results": [
+    "pass",
+    "fail",
+    "blocked",
+    "not_run",
+    "not_applicable"
+  ],
+  "decision": [
+    "review_pending",
+    "changes_requested",
+    "ready_for_owner_review"
+  ]
+}

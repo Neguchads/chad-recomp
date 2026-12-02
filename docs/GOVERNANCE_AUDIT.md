@@ -28,3 +28,19 @@ All eight observed checks at b4879526ce83ffe5ba12fcf502d04c20d19c3109 passed (CS
 ## Phase 4 verification
 
 Commit 3384ce9beacd8bdf3952007f338b99185d84afd4: all 12 observed checks completed successfully, including both compatibility jobs, reusable metadata contract calls, CSR OS matrix and NAVI/NEF. Compatibility runs 46191533911 and 46191530074 validate the real pinned public CDOS inventory with Python, blob identity, expected counts and deterministic output check. This is not gameplay validation. Phase 5 stages CHAD self-adoption; its revision requires independent checks.
+
+## Phase 5 integration and release-candidate review
+
+PR #7 merged at 2026-11-29T00:10:16Z (2026-11-28 21:10 BRT); head bac93b24929e9a5252e8b05aaa5ffc7a68877f12 had 13 successful observed checks. Main merge commit 7a9968ff853340c2c3e751c387baf2fbcb913766 had eight successful observed checks, including CSR OS matrix, compatibility, metadata and Dependabot. Main/development trees matched; no rulesets returned and both branch records indicated protected=false. GitHub issue chooser fetch through the connector returned 404; actual rendering remains unverified. No rule changes.
+
+### Distinct public project profile review
+
+NAVI GitHomepage at 090bf90aa6da69b10c617cfbe6b100044adccc6a is a Node web/tooling project. Read package scripts, native test workflow, contributor policy, feature form and Dependabot. The existing Node 22 workflow runs npm ci --ignore-scripts, tests, ESLint, benchmarks and format checks; retain those native checks, existing labels and dependency configuration. The universal form fields and acceptance/rollback model map to its contributor policy without requiring game-specific fixtures. Add missing maintainer forms only after review; existing community forms remain local overlays. This is a read-only design/profile comparison, not execution or actual adoption. CDOS real registry compatibility was independently verified by CI; CDOS legacy-branch provenance blocker remains.
+
+## Documentation completion candidate
+
+Prior rc.1 head b4e7595eb46fad1f3105445636217386afc57406 passed 12/12 observed checks. NAVI Core PR #39 head 916e1f47bc4fd7db51fd2b02634fce0a63589745 passed six verification jobs; four publication-related jobs skipped. Existing architecture, AGENTS, changelog, schemas and NEF references were reviewed before adding original documentation templates. rc.2 structural checks require independent CI. Actual chooser and ruleset enforcement remain unverified.
+
+## Review system candidate
+
+rc.2 head abc8584c261db1b1c39fbed439fbbb9e06be82c1 passed 12/12 observed checks. rc.3 adds local review-record validation and tests for stale revision/target, open findings, risk coverage, exception dates, duplicate IDs and false independence. It does not verify external evidence or enforce GitHub approvals. Check exact new head independently.
