@@ -73,3 +73,8 @@ rc.3 head 12b4eff0e13d707cf40539f5b3c54cd2f08e0be3 passed 12/12 observed checks.
 ## Branch governance adoption — 2026-12-07
 
 Documentation/configuration candidate from development `c1b14505a5204c9c9a54a431c7e75ba1f753b21d`. PR #8 is active; do not change its scope or promote main. New policy remains advisory pending reviewed integration, template compatibility and owner administration. No refs deleted or permissions modified. Rollback by reviewed revert.
+
+
+## Governance validator follow-up
+
+Added standard-library-only read-only inventory and schema validator with unit tests on PR #10, previous head `463064ad8537c4a5718222e5b8b33c8d5799e13d`. Existing CI discovers tests automatically. No remote calls, Git mutations, workflow permission changes or automated cleanup. Inventory count is conservative, not proof of inactivity. Exact new-head CI pending; rollback by reviewed revert.

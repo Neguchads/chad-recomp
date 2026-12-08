@@ -36,3 +36,8 @@ Development baseline c1b14505a5204c9c9a54a431c7e75ba1f753b21d. Preserve open PR 
 | `feat/nef-pilot-ci` | `1fe4305c8d25c34d857157d06819d76e6466dbc8` | not reported protected |
 | `feat/nef-reference-adoption` | `b9de03098d5c84398c8da3cdfb79d522b283d862` | not reported protected |
 | `main` | `7a9968ff853340c2c3e751c387baf2fbcb913766` | not reported protected |
+
+
+## Read-only validation
+
+Run `python tools/branch_governance.py .github/branch-governance.json` for structural checks. Optionally supply `--inventory path/to/branches.json` (a unique JSON array of names collected from GitHub). The report flags missing permanent refs, legacy names and inventory budgets, but does not establish activity, branch protection, code equivalence or safe deletion. Existing CSR unit-test discovery runs the contract tests. Consumer rollout remains a separate reviewed step; the existing template contract is unchanged.
