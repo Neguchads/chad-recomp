@@ -11,3 +11,8 @@ Observed CHAD baseline after PR #7: main and development had identical trees; br
 - Record approved configuration, date, reviewer, exceptions and rollback. Never grant broad bypass or disable existing protection merely to pass a PR.
 
 The connected API cannot apply rulesets or inspect detailed branch protection in this session. The owner must review and configure settings in GitHub, then record verification. No settings were changed.
+
+
+## Portfolio lifecycle
+
+See [Chad Branch Governance v1.0](BRANCHES.md). Verify actual protections and preserve the owner-only cleanup boundary.

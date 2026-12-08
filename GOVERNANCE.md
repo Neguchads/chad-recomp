@@ -51,3 +51,8 @@ Use the [review standard](docs/REVIEW_STANDARD.md) and risk-based review areas. 
 ## Distribution integration
 
 Review applicable [RecompLauncher SDK integration](docs/RECOMPLAUNCHER_STANDARD.md) and publish only independently verified, sanitized distribution evidence. Catalog approval is separate from engineering review.
+
+
+## Chad Branch Governance v1.0
+
+Use the [portfolio branch lifecycle](docs/BRANCHES.md) as a reference profile. Existing CSR, review and release requirements remain normative; this adds no merge or administrative authority.

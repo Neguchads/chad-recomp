@@ -68,3 +68,8 @@ Previous rc.2 head abc8584c261db1b1c39fbed439fbbb9e06be82c1 passed 12/12 checks.
 ## Launcher distribution increment
 
 rc.3 head 12b4eff0e13d707cf40539f5b3c54cd2f08e0be3 passed 12/12 observed checks. Added original RecompLauncher integration standard, release checklist, read-only aggregate audit and tests (issue #9), using official SDK e6430cab and CDOS reference 33a6991. Latest CI requires independent verification. CSOTN legacy game field and CDOS guide setting-count drift require consumer review. CCOD public-safe path missing; no other branch exposure. No game files, consumer changes, release or catalog changes. Official schema and actual launcher/runtime tests remain outstanding. NAVI Core #40 tracks visualization integration.
+
+
+## Branch governance adoption — 2026-12-07
+
+Documentation/configuration candidate from development `c1b14505a5204c9c9a54a431c7e75ba1f753b21d`. PR #8 is active; do not change its scope or promote main. New policy remains advisory pending reviewed integration, template compatibility and owner administration. No refs deleted or permissions modified. Rollback by reviewed revert.
