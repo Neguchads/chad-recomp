@@ -58,3 +58,14 @@ Use the existing roadmap and architecture references with the optional NEF mappi
 - [x] Audit official SDK and CDOS/CSOTN/public-safe CCOD manifest surfaces; add policy, checklist and offline aggregate audit tests.
 - [ ] Verify new CI, official pinned schema against actual artifacts, consumer runtime/settings and launcher smoke; adopt through reviewed PRs.
 - [ ] Integrate reviewed distribution evidence into NAVI Core #40 and public portfolio without duplicating source registries.
+
+
+## Branch governance adoption
+
+- [x] Prepare the v1.0 reference policy, advisory configuration and recovery inventory.
+- [ ] Review exact candidate CI and integrate into development after resolving release-candidate coordination; evaluate template/validator integration without changing existing contracts.
+- [ ] Verify owner-managed protections and reviewed cleanup.
+
+
+- [x] Add read-only branch policy validator and unit tests to existing CSR test discovery.
+- [ ] Verify exact new-head CI; adopt the validated tool in consumers after review.
